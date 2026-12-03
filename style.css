@@ -257,6 +257,7 @@ body {
 .artwork-text2 p {
     margin-bottom: 50px;
 }
+
 .artwork-text {
     line-height: 1.8;
     font-size: 14px;
@@ -1041,14 +1042,13 @@ mark.keyword {
 
 
 
-/* ===== 牧童短笛：音乐氛围动效 ===== */
+
 .music-block {
   position: relative;
   overflow: hidden;
   padding-bottom: 48px;
 }
 
-/* 字体轻微呼吸 */
 .music-block p {
   animation: text-breathe 6s ease-in-out infinite;
 }
@@ -1058,7 +1058,7 @@ mark.keyword {
   50% { opacity: 0.86; }
 }
 
-/* 漂浮音符：数量多，错落分布 */
+
 .music-note {
   position: absolute;
   color: #b8b0a4;
@@ -1086,7 +1086,7 @@ mark.keyword {
   100% { transform: translateY(-56px) rotate(-10deg); opacity: 0; }
 }
 
-/* 底部柔和波形 */
+
 .wave-bar {
   position: absolute;
   left: 0;
